@@ -30,14 +30,14 @@ export default function SkillsPage() {
   ];
 
   return (
-    <section id="skills" className="py-8 px-4 max-w-6xl mx-auto">
+    <section id="skills" className="py-8 px-4 max-w-8xl mx-auto bg-gray-900">
       <h2 className="text-4xl sm:text-5xl font-bold text-yellow-300 mb-12 text-center">
         My Skills
       </h2>
 
-      <div className="flex flex-col md:flex-row gap-8">
-        {/* Technical Skills */}
-        <div className="md:flex-2 bg-gray-800 p-6 rounded-lg shadow-md">
+      <div className="flex flex-col md:flex-row gap-8 mb-50 pl-15 pr-15">
+        
+        <div className="md:flex-2 bg-gray-800 p-6 rounded-lg shadow-md ">
           <h3 className="text-2xl sm:text-3xl font-semibold text-yellow-200 mb-6">
             Technical Skills
           </h3>
@@ -56,7 +56,7 @@ export default function SkillsPage() {
           </div>
         </div>
 
-        {/* Soft Skills */}
+        
         <div className="md:flex-1 bg-gray-800 p-6 rounded-lg shadow-md">
           <h3 className="text-2xl sm:text-3xl font-semibold text-yellow-200 mb-4">
             Soft Skills

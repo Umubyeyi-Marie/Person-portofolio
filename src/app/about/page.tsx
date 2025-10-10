@@ -2,16 +2,16 @@ import Image from "next/image";
 
 export default function About() {
   return (
-    <section id="about" className="px-6 py-16">
+    <section id="about" className="px-6 py-16 bg-gray-900">
       <h2 className="text-4xl md:text-5xl font-bold text-center text-yellow-300 mb-10">
         About Me
       </h2>
 
       <div className="flex flex-col md:flex-row items-center gap-12 p-8 rounded-lg shadow-lg max-w-6xl mx-auto bg-gray-800">
-        {/* Text */}
+        
         <div className="w-full md:w-1/2">
-          <p className="text-lg md:text-xl text-gray-300 leading-relaxed">
-            I’m Umubyeyi Marie Bienvenue, a passionate web developer with a deep
+          <p className="text-lg md:text-xl text-gray-300 leading-relaxed p-10">
+            I am Umubyeyi Marie Bienvenue, a passionate frontend developer with a deep
             love for creating beautiful and meaningful interfaces. My journey
             into web development began with curiosity, experimenting with simple
             websites and discovering how a few lines of code could bring ideas
@@ -28,7 +28,6 @@ export default function About() {
           </p>
         </div>
 
-        {/* Image */}
         <div className="w-full md:w-1/2 flex items-center justify-center">
           <Image
             src="/me.jpg"

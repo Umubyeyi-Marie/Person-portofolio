@@ -7,15 +7,16 @@ export default function Home() {
       className="px-4 py-16 md:py-22 flex flex-col md:flex-row items-center justify-between bg-gray-900 w-full mx-auto h-screen"
     >
       <div className="md:w-1/2 mb-10 md:mb-0 md:p-5 md:ml-10">
-        <h2 className="text-4xl font-extrabold text-yellow-300 mb-4">Hi</h2>
-        <p className="text-lg text-gray-200 mb-6 md:mb-4 leading-relaxed">
-          I'm Umubyeyi Marie Bienvenue, a creative developer crafting stunning,
-          functional web experiences with modern tech. As Umubyeyi, I'm
+        <h2 className="text-4xl font-extrabold text-yellow-300 mb-4">Hi,</h2>
+        <p className="text-xl text-gray-200 mb-6 md:mb-4 leading-relaxed">
+          I am Umubyeyi Marie Bienvenue, a creative frontend developer crafting stunning,
+          functional web experiences with modern tech. As Umubyeyi, I am
           passionate about translating ideas into user-friendly interfaces that
-          leave a lasting impression. From front-end design to seamless user
+          leave a lasting impression.
+          {/*  From front-end design to seamless user
           interactions, I focus on detail and performance. I strive to push
           boundaries in digital experiences and love exploring new tools and
-          technologies to stay ahead in the web development space.
+          technologies to stay ahead in the web development space. */}
         </p>
         <a
           href="/about"
