@@ -35,7 +35,7 @@ export default function SkillsPage() {
         My Skills
       </h2>
 
-      <div className="flex flex-col md:flex-row gap-8 mb-50 pl-15 pr-15">
+      <div className="flex flex-col md:flex-row gap-8 mb-50 pl-15 pr-15 ">
         
         <div className="md:flex-2 bg-gray-800 p-6 rounded-lg shadow-md ">
           <h3 className="text-2xl sm:text-3xl font-semibold text-yellow-200 mb-6">
