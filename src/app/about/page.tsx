@@ -7,7 +7,7 @@ export default function About() {
         About Me
       </h2>
 
-      <div className="flex flex-col md:flex-row items-center gap-12 p-8 rounded-lg shadow-lg max-w-6xl mx-auto bg-gray-800">
+      <div className="flex flex-col md:flex-row items-center gap-6  rounded-lg shadow-lg max-w-6xl mx-auto bg-gray-800 mb-25 md:bg-gray-800">
         
         <div className="w-full md:w-1/2">
           <p className="text-lg md:text-xl text-gray-300 leading-relaxed p-10">
@@ -27,6 +27,7 @@ export default function About() {
             connecting with people.
           </p>
         </div>
+
 
         <div className="w-full md:w-1/2 flex items-center justify-center">
           <Image
