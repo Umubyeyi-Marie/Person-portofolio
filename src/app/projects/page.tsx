@@ -23,7 +23,7 @@ const projects = [
   },
 ];
 
-export default function ProjectsPage() {
+export default function Projects() {
   return (
     <section className="flex flex-col items-center bg-gray-900 py-10 px-4">
       <h1 className="text-4xl sm:text-5xl font-bold text-yellow-400 mb-10 text-center">
